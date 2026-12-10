@@ -9,7 +9,7 @@ def home():
 
 @app.route("/about")
 def about():
-    return "BallotBridge explains ballot measures in plain language"
+    return render_template("about.html")
 
 if __name__ == "__main__":
     app.run(debug=True, port = 5001) 
