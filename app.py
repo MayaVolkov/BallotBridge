@@ -12,7 +12,7 @@ print(words[0]["word"])
 
 @app.route("/")
 def home():
-    return render_template("index.html")
+    return render_template("index.html", words=words) #passing the variable words to the index.html file
 
 @app.route("/about")
 def about():
