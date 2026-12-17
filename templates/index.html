@@ -13,9 +13,9 @@
     {% for entry in words %}
         <p>{{entry["word"]}}</p>
         <p>{{entry["definition"]}}</p>
-        {% for synonym in entry ["synonyms"] %}
-            <p>{{synonym}}</p>
-        {% endfor %}
+        <ul>{% for synonym in entry["synonyms"] %}
+            <li>{{synonym}}</li>
+        {% endfor %}</ul> 
     {% endfor %}
 
     
