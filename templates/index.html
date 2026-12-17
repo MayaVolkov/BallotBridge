@@ -13,12 +13,15 @@
     {% for entry in words %}
         <p>{{entry["word"]}}</p>
         <p>{{entry["definition"]}}</p>
+    {#pulling out each synonym in the synonyms list and displaying it on the index.html page#}
         <ul>{% for synonym in entry["synonyms"] %}
             <li>{{synonym}}</li>
         {% endfor %}</ul> 
-    {% endfor %}
+       {#pulling out each translation in the translation dictionary and displaying it on the index.html page#}
+        <p> Spanish: {{entry["translation"]["spanish"]}}</p>
+        
+        <p> Hebrew: <span lang = "he" dir = "rtl" > {{entry["translation"]["hebrew"]}} </span> </p>    {% endfor %}
 
-    
 
 </body>
 </html>
