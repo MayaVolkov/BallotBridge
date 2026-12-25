@@ -1,0 +1,43 @@
+[{
+   "title": "Amendment 81: Law Enforcement Communication with Federal Immigration Authorities",
+   "measure_number" : "81", 
+   "state": "Colorado",
+   "year": "2026", 
+   "official_guide_link": "https://leg.colorado.gov/ballots/law-enforcement-communication-with-federal-immigration-authorities-2/files/blue-book",
+   "proposes": ["???", "???"],
+   "arguments_for":  ["???", "???"], 
+   "arguments_against": ["???", "???"], 
+   "fiscal_impact": [
+    {
+        "heading": "State Spending" ,
+        "text": "???"
+   },
+   {
+        "heading": "Local Government Spending",  
+        "text": "???"
+   }
+   ],
+   "what_your_vote_means": {
+        "no": "???", 
+        "yes": "???"
+   },
+   "summary_and_analysis": [
+    {
+        "question": "What does the measure do?",
+        "answer": "???"
+
+    },
+    {
+        "question": "Which individuals are subject to notification?",
+        "answer": "???"
+    },
+    {
+        "question": "What is current law related to communication with federal immigration authorities?",
+        "answer": "???"
+    },
+    {
+        "question": "What authority do local governments have to engage with federal immigration authorities?",
+        "answer": "???"
+    }
+   ]
+}]
