@@ -9,17 +9,27 @@
 <body>
     <h1>BallotBridge</h1>
    <p>Plain-language ballot measures.</p> 
-{#pulling out each measure and the proposed changes in the measures.json file and displaying it on the index.html page#}
+
+   {#pulling out each measure and the proposed changes in the measures.json file and displaying it on the index.html page#}
     {% for measure in measures %}
+    {#measure title#}
         <h2>{{measure["title"]}}</h2>
+    {#states the action of the proposed changes#}
         <h3>{{measure["proposes_heading"]}}</h3>
         <ul>
+        {#describes the proposed changes#}
             {% for description in measure["proposes"] %}
                 <li>{{description}}</li>
             {% endfor %}
         </ul>
+    {#describes what voting yes or no would do#}
+        <h3>What Your Vote Means</h3>
+        <h4>Voting Yes:</h4>
+        <p>{{measure["what_your_vote_means"]["yes"]}}</p>
+        <h4>Voting No:</h4>
+        <p>{{measure["what_your_vote_means"]["no"]}}</p>
         {% endfor %}
-    
+
     {#pulling out each word and the definition in the words.json file and displaying it on the index.html page#}
     {% for entry in words %}
         <p>{{entry["word"]}}</p>
