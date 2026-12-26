@@ -2,5 +2,31 @@
 [{"word" : "levy",
 "definition" : "a local governments request asking voters for permission to charge property owners money set aside for one specific service",
 "synonyms" : ["dedicated tax", "tax used in one specific area or purpose"],
-"translation" : {"hebrew" : "???" , "spanish" : "???" }
-}]
+"translation" : {"hebrew" : "היטל" , "spanish" : "gravamen" }
+},
+{"word" : "felony",
+"definition" : "a more serious category of crime than a misdemeanor, which can be punished by time in prison",
+"synonyms" : ["serious crime", "major offense"],
+"translation" : {"hebrew" : "פשע" , "spanish" : "delito grave" }
+},
+{"word" : "due process",
+"definition" : "the right to fair legal steps before the government can take away someone's life, freedom, or property",
+"synonyms" : ["fair legal process", "fair treatment under the law"],
+"translation" : {"hebrew" : "הליך הוגן" , "spanish" : "debido proceso" }
+},
+{"word" : "lawfully present",
+"definition" : "being in the United States legally, for example as a citizen or with permission under immigration law",
+"synonyms" : ["in the country legally", "having legal status"],
+"translation" : {"hebrew" : "שוהה כחוק" , "spanish" : "con presencia legal" }
+},
+{"word" : "civil immigration enforcement",
+"definition" : "carrying out immigration laws through the non-criminal system, such as detaining or deporting someone, instead of charging them with a crime",
+"synonyms" : ["non-criminal immigration enforcement"],
+"translation" : {"hebrew" : "אכיפה אזרחית של חוקי ההגירה" , "spanish" : "aplicación civil de las leyes de inmigración" }
+},
+{"word" : "judicial warrant",
+"definition" : "a written order from a judge that allows officers to do something specific, such as arrest a person or search a place",
+"synonyms" : ["warrant signed by a judge", "judge's order"],
+"translation" : {"hebrew" : "צו שופט" , "spanish" : "orden judicial" }
+}
+]
