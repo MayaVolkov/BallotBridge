@@ -4,40 +4,40 @@
    "state": "Colorado",
    "year": "2026", 
    "official_guide_link": "https://leg.colorado.gov/ballots/law-enforcement-communication-with-federal-immigration-authorities-2/files/blue-book",
-   "proposes": ["???", "???"],
-   "arguments_for":  ["???", "???"], 
-   "arguments_against": ["???", "???"], 
+   "proposes": ["require state and local law enforcement to make a reasonable effort to determine whether an individual charged with a crime is lawfully present, if the charge is a crime of violence or the individual has a prior felony conviction; and", "notify federal immigration authorities within 72 hours of filing charges if law enforcement cannot determine that the charged individual is lawfully present in the United States."],
+   "arguments_for":  ["Violent individuals and repeat offenders residing in the United States unlawfully should be reported to federal immigration authorities for further enforcement action, which could include removal from the country. The measure increases communication and coordination between Colorado law enforcement and federal immigration authorities to identify individuals who may pose a threat to public safety, without targeting those who are otherwise law-abiding and contribute positively to society.", "The measure creates a new uniform statewide standard for cooperation with federal immigration authorities. Consistent requirements across jurisdictions improve enforcement and reduce variation among local policies, thus improving public safety and allowing the criminal justice system to work efficiently and effectively in removing potential criminals from the country."], 
+   "arguments_against": ["The measure undermines the constitutional right to due process and the presumption of innocence by requiring local law enforcement to report individuals to DHS and Immigration and Customs Enforcement (ICE) before a court determines whether the individual committed a crime. Criminal charges are allegations, not findings of guilt, and individuals should not face potentially life-altering immigration consequences, including deportation, before receiving a fair trial. People who are legally present or who are found to not have committed any crime could be swept up in immigration enforcement actions if they are unable to prove their status in the measure’s strict 72-hour timeframe.", "The measure is too broad to be enforced equitably and consistently, which erodes trust between law enforcement and their communities. By failing to define key terms such as “reasonable effort” or “lawful presence,” enforcement is left up to the discretion of individual officers, who may rely on subjective characteristics such as language spoken or personal appearance when deciding to review a person’s legal status. This breakdown in trust may deter some individuals from reporting crimes, cooperating with investigations, or seeking assistance for fear of subjecting themselves or members of their community to immigration enforcement."], 
    "fiscal_impact": [
     {
         "heading": "State Spending" ,
-        "text": "???"
+        "text": "In state budget year 2026-27, state spending and workload will increase for agencies that employ law enforcement officers. Two departments require system updates: the Department of Revenue requires $50,000 to access federal databases and make programming changes, and the Department of Natural Resources requires $10,000 to update computer systems. The measure does not specify a funding source to pay for these costs and it is assumed that they will be paid from the General Fund. Workload may also increase in these departments, as well as the departments of Higher Education, Human Services, Judicial, Law, and Public Safety, to the extent they are required to determine a charged individual's immigration status and communicate with the federal government on affected cases; however, this work will be primarily conducted by local governments."
    },
    {
         "heading": "Local Government Spending",  
-        "text": "???"
+        "text": "Local law enforcement agencies, including police, district attorney offices, and Regional Transportation District officers, will have increased workload and potential spending. As with the state, the added workload involves determining a charged individual's immigration status and communicating with the federal government on affected cases. Because this determination happens after charges are filed, most of the workload will fall on district attorney offices. The amount of work will vary by jurisdiction depending on how many individuals are charged there. Spending, if incurred, will be on systems updates."
    }
    ],
    "what_your_vote_means": {
-        "no": "???", 
-        "yes": "???"
+        "no": "A “no” vote on Amendment 81 maintains current law, which allows cooperation with federal immigration authorities in some criminal matters, but limits state and local law enforcement involvement in civil immigration enforcement.", 
+        "yes": "A “yes” vote on Amendment 81 requires law enforcement to notify federal immigration authorities after filing certain criminal charges against individuals who are not confirmed to be lawfully present."
    },
    "summary_and_analysis": [
     {
         "question": "What does the measure do?",
-        "answer": "???"
+        "answer": "Amendment 81 requires certified peace officers employed by a law enforcement agency, correctional officers, and district attorney personnel to notify the federal Department of Homeland Security (DHS) within 72 hours of charging someone with a crime if the charge is a crime of violence or if the individual has a prior felony conviction. The notification requirement applies if the charged individual is not lawfully present in the United States, or if their lawful status cannot be determined."
 
     },
     {
         "question": "Which individuals are subject to notification?",
-        "answer": "???"
+        "answer": "The measure applies to an individual charged with, but not yet convicted of, a crime of violence, which are crimes causing serious bodily harm or death to another person, or involving the use of a deadly weapon. This includes crimes such as murder, assault, arson, escape, extortion, kidnapping, aggravated robbery, and certain sexual offenses and human trafficking.\n\nThe measure also applies to individuals with any prior felony conviction, regardless of when it occurred, who are charged with any type of crime—including traffic violations, petty offenses, misdemeanors, and felonies.\n\nIn all cases, the measure applies once the individual is formally charged with a crime, not at the time of arrest, and before any legal process has determined whether they are guilty or innocent."
     },
     {
         "question": "What is current law related to communication with federal immigration authorities?",
-        "answer": "???"
+        "answer": "Colorado law currently permits state and local law enforcement to cooperate in the enforcement of federal criminal law, but limits state and local participation in civil immigration enforcement. Among other restrictions, state and local government agencies and employees are prohibited from sharing certain nonpublic personal information with federal immigration authorities, unless directed by federal law, a court order, or a judicial warrant. Employees who violate these prohibitions may be subject to a fine of up to $50,000. However, neither federal nor state law require law enforcement agencies to notify federal immigration authorities when unlawfully present individuals are charged with crimes. State and local authorities do not currently track or publish data on how many unlawfully present individuals are charged with crimes of violence or are charged with any crime after a prior felony conviction."
     },
     {
         "question": "What authority do local governments have to engage with federal immigration authorities?",
-        "answer": "???"
+        "answer": "Unless prohibited by state law, local governments have the authority to determine their level of cooperation and communication with federal immigration authorities. For example, the City and County of Denver expanded upon state law by prohibiting federal immigration authorities from accessing city-controlled property like courthouses. Conversely, El Paso County requires officers to notify federal immigration authorities if they suspect that an individual in their custody does not have legal status."
     }
    ]
 }]
