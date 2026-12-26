@@ -61,7 +61,7 @@
 
     {#pulling out each word and the definition in the words.json file and displaying it on the index.html page#}
     {% for entry in words %}
-    <div hidden>
+        <div hidden data-word="{{entry['word']}}">
         <p>{{entry["word"]}}</p>
         <p>{{entry["definition"]}}</p>
     {#pulling out each synonym in the synonyms list and displaying it on the index.html page#}
