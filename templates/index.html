@@ -12,6 +12,7 @@
 {#pulling out each measure and the proposed changes in the measures.json file and displaying it on the index.html page#}
     {% for measure in measures %}
         <h2>{{measure["title"]}}</h2>
+        <h3>{{measure["proposes_heading"]}}</h3>
         <ul>
             {% for description in measure["proposes"] %}
                 <li>{{description}}</li>
