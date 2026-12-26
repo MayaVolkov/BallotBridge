@@ -14,6 +14,7 @@
     {% for measure in measures %}
     {#measure title#}
         <h2>{{measure["title"]}}</h2>
+
     {#states the action of the proposed changes#}
         <h3>{{measure["proposes_heading"]}}</h3>
         <ul>
@@ -22,12 +23,20 @@
                 <li>{{description}}</li>
             {% endfor %}
         </ul>
+
     {#describes what voting yes or no would do#}
         <h3>What Your Vote Means</h3>
         <h4>Voting Yes:</h4>
         <p>{{measure["what_your_vote_means"]["yes"]}}</p>
         <h4>Voting No:</h4>
         <p>{{measure["what_your_vote_means"]["no"]}}</p>
+    {#summary and analysis#}
+        <h3> Summary and Analysis</h3>
+        {% for summary in measure["summary_and_analysis"] %}
+            <h4>{{summary["question"]}}</h4>
+            <p class="answer">{{summary["answer"]}}</p>
+        {% endfor %}
+
     {#describes the arguments for and against the proposed changes#}
         <h3> Arguments For</h3>
         <ol>
@@ -41,6 +50,13 @@
             <li>{{argument}}</li>
         {% endfor %}
         </ol>
+
+    {#Describing the fiscal impact#}
+        <h3> Fiscal Impact</h3>
+        {% for impact in measure["fiscal_impact"] %}
+            <h4>{{impact["heading"]}}</h4>
+            <p>{{impact["text"]}}</p>
+        {% endfor %}
     {% endfor %}
 
     {#pulling out each word and the definition in the words.json file and displaying it on the index.html page#}
