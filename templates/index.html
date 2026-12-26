@@ -28,7 +28,20 @@
         <p>{{measure["what_your_vote_means"]["yes"]}}</p>
         <h4>Voting No:</h4>
         <p>{{measure["what_your_vote_means"]["no"]}}</p>
+    {#describes the arguments for and against the proposed changes#}
+        <h3> Arguments For</h3>
+        <ol>
+        {% for argument in measure["arguments_for"] %}
+            <li>{{argument}}</li>
         {% endfor %}
+        </ol>
+        <h3> Arguments Against</h3>
+        <ol>
+        {% for argument in measure["arguments_against"] %}
+            <li>{{argument}}</li>
+        {% endfor %}
+        </ol>
+    {% endfor %}
 
     {#pulling out each word and the definition in the words.json file and displaying it on the index.html page#}
     {% for entry in words %}
