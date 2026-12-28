@@ -5,10 +5,12 @@
     <meta charset="utf-8">
     <title>BallotBridge</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
 </head>
 <body>
     <h1>BallotBridge</h1>
    <p>Plain-language ballot measures.</p> 
+   <button class = "word" data-lookups="due process"> due process</button>
 
    {#pulling out each measure and the proposed changes in the measures.json file and displaying it on the index.html page#}
     {% for measure in measures %}
